@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>My Todo App</h1>
+      <button id="themeBtn">🌙 Dark Mode</button>  
+
+       <div class="input-section">
+    <input type="text" id="todoInput" placeholder="Enter a task">
+
+    <input type="date" id="dueDate">
+
+    <button id="addBtn">Add Task</button>
+
+    <button id="clearBtn">Clear All</button>
+</div> 
+
+      <p id="taskCount">Tasks: 0</p>
+   <p id="completedCount">Completed: 0 / 0</p>   
+ <div class="filter-section">
+    <button id="allBtn">All</button>
+    <button id="completedBtn">Completed</button>
+    <button id="pendingBtn">Pending</button>
+</div>     
+
+<ul id="todoList"></ul>  
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
